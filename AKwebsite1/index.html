@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AK SMART SOLUTIONS</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container flex between">
+      <img src="Logo.png" alt="AK Smart Solutions Logo" class="logo">
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#whyus">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero with Slider -->
+  <section class="hero">
+    <div class="slider">
+      <div class="slide active" style="background-image: url('slide1.jpg');"></div>
+      <div class="slide" style="background-image: url('slide2.jpg');"></div>
+      <div class="slide" style="background-image: url('slide3.jpeg');"></div>
+    </div>
+    <div class="hero-text">
+      <h1>Innovative. Reliable. Future-Ready.</h1>
+      <p>Your trusted partner for smart IT solutions and efficient contracting services.</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      AK SMART SOLUTIONS is a client-focused IT and General Contracting company. 
+      We specialize in delivering cutting-edge technology solutions that empower businesses 
+      and individuals to achieve efficiency, growth, and digital transformation.
+    </p>
+    <p>
+      Our vision is to be the leading provider of innovative IT services in Nigeria, 
+      combining technical expertise, professionalism, and customer-centered approaches 
+      to meet the needs of our clients.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section bg-light">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Computer Supply & Hardware</h3>
+        <p>
+          We provide reliable and affordable desktops, laptops, and accessories from trusted 
+          brands. Our hardware solutions are tailored to meet both personal and enterprise needs.
+        </p>
+      </div>
+      <div class="card">
+        <h3>IT Support Services</h3>
+        <p>
+          From troubleshooting to regular maintenance, we ensure your systems run smoothly 
+          with minimal downtime.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Web Design & Development</h3>
+        <p>
+          Stunning, responsive, and user-friendly websites designed to establish a strong 
+          digital presence for your business.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Networking Solutions</h3>
+        <p>
+          Secure, efficient, and scalable networking solutions, including LAN, WAN, and CCTV 
+          installations for homes and businesses.
+        </p>
+      </div>
+      <div class="card">
+        <h3>General Contracting</h3>
+        <p>
+          We also offer general contracting services, ensuring professionalism, timeliness, 
+          and quality delivery for every project.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section id="whyus" class="section">
+    <h2>Why Choose Us?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Experienced Team</h3>
+        <p>Our team consists of certified experts with years of industry experience.</p>
+      </div>
+      <div class="card">
+        <h3>Affordable Solutions</h3>
+        <p>We deliver high-quality services at competitive prices.</p>
+      </div>
+      <div class="card">
+        <h3>Fast Support</h3>
+        <p>We provide quick response times and dedicated customer service.</p>
+      </div>
+      <div class="card">
+        <h3>Client-Centered</h3>
+        <p>Your satisfaction is our priority, and we tailor solutions to your unique needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section bg-dark">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you. Fill the form below:</p>
+
+    <!-- Message box for success/error -->
+    
+
+    <form action="contact.php" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <p class="small">You can also email us at <b>support@aksmartsolutions.com</b></p>
+
+    <!-- Social Media -->
+    <div class="socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> AK SMART SOLUTIONS. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Auto year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Slider Script
+    let slides = document.querySelectorAll('.slide');
+    let current = 0;
+    setInterval(() => {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 4000);
+  </script>
+</body>
+</html>
